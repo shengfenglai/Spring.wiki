@@ -1,0 +1,1 @@
+这个分支展示了一个简单的spring IOC的小例子，把bean交给spring管理
