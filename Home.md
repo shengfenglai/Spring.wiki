@@ -1,1 +1,1 @@
-1.Spring IOC
+1.Spring IOC,a simple spring ioc example.<spring 4.0>
